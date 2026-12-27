@@ -1,1 +1,1 @@
-{"tag":"2026-12-27_11h06","notes":"Parcours à plusieurs branches : détection automatique et bouton « Branche » sur la carte.\nDiverses améliorations depuis la version du 06/12."}
+{"tag": "2026-12-27_18h20", "notes": "Cartes hors ligne : l'appli signale quand une carte plus récente existe et permet de la mettre à jour.\nL'ancienne carte reste utilisable pendant le téléchargement."}
