@@ -1,1 +1,1 @@
-{"tag":"2026-12-27_18h40","notes":"Menus : quand la place manque, ils défilent au lieu d'écraser les boutons, avec une indication qu'il y a d'autres options."}
+{"tag":"2026-12-31_12h10","notes":"POI du générateur affichés sur la carte en modes Trace et Orientation (nom, distance, cap et description au toucher) ; ils ne créent plus de notes vides en mode Roadbook."}
